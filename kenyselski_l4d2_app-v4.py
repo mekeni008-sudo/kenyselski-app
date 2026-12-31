@@ -1635,7 +1635,7 @@ IS_OWNER = _is_owner()
 
 
 # ------------- Auto update -------------
-APP_VERSION = "4.1"   # raise this number every time you publish an update
+APP_VERSION = "4.4"   # raise this number every time you publish an update
 
 
 def _version_number(text):
